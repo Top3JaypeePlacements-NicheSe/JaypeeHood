@@ -1,10 +1,29 @@
-# CampusFlow
+## JaypeeHood
 
 **Integrated Campus Operations and Hostel Management System**
 
-CampusFlow is a proposed digital platform for coordinating student-facing campus services and the operational workflows of university staff. Its initial target is Jaypee University, Guna, with a design direction that can later support configuration and deployment at other institutions.
+JaypeeHood is a proposed digital platform for coordinating student-facing campus services and the operational workflows of university staff. Its initial target is Jaypee University, Guna, with a design direction that can later support configuration and deployment at other institutions.
 
-## Documentation
+### Built By
+
+<h1><a href="https://github.com/onlyarnav">Arnav Purohit</a></h1>
+<h1><a href="https://github.com/Aryansinghparmar2321">Aryan Parmar</a></h1>
+<h1><a href="https://github.com/">Shivam Saxena</a></h1>
+
+### Core Features
+
+- **Visitor Management** — Streamlined visitor registration, tracking, and gate entry workflows.
+- **Student Leave Management** — Digital leave applications and authorized staff approval workflows.
+- **Complaint Management** — Issue reporting, routing, and resolution tracking for campus and hostel facilities.
+- **Lost & Found** — Centralized reporting and recovery of lost items across campus.
+- **Campus Map** — Interactive navigation and location discovery across university buildings and facilities.
+- **Mess Information & Services** — Daily menus, schedules, and mess-related updates.
+- **Guest-House Booking** — Room availability and reservation management for campus guests.
+- **Announcements & Notifications** — Real-time campus-wide and targeted alerts for students and staff.
+- **Emergency Assistance** — Quick-access emergency support and incident escalation.
+- **AI Modules** — Intelligent Complaint Management (automated categorization/prioritization) and a RAG-based Campus Assistant for answering campus queries.
+
+### Documentation
 
 Read the documents in this order:
 
