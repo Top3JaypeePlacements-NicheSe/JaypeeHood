@@ -4,7 +4,7 @@
 
 ## 1. UX goals
 
-CampusFlow should make common tasks obvious, quick and trustworthy. A student should not need to understand university organizational structure to find the right service. Staff should be able to process queues efficiently without seeing unrelated personal information.
+JaypeeHood should make common tasks obvious, quick and trustworthy. A student should not need to understand university organizational structure to find the right service. Staff should be able to process queues efficiently without seeing unrelated personal information.
 
 Design for:
 - Mobile-first student use.

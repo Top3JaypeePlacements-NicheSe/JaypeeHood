@@ -1,17 +1,17 @@
 # 01 — Project Overview
 
-**Project:** CampusFlow  
-**Formal title:** CampusFlow — Integrated Campus Operations and Hostel Management System  
+**Project:** JaypeeHood  
+**Formal title:** JaypeeHood — Integrated Campus Operations and Hostel Management System  
 **Initial target:** Jaypee University, Guna  
 **Document status:** Working product definition; institutional discovery and MVP validation remain open.
 
 ## 1. Executive summary
 
-CampusFlow is a centralized platform intended to simplify the everyday administrative and service workflows of a university campus. It connects students with authorized university personnel and service teams through a student-facing mobile application and role-specific staff web dashboards.
+JaypeeHood is a centralized platform intended to simplify the everyday administrative and service workflows of a university campus. It connects students with authorized university personnel and service teams through a student-facing mobile application and role-specific staff web dashboards.
 
 The platform aims to replace or complement fragmented processes—such as paper registers, manual approvals, phone calls, messaging groups and disconnected departmental tools—with traceable digital workflows. Examples include registering a visitor before arrival, requesting hostel leave, submitting and tracking a maintenance complaint, checking the mess menu, requesting guest-house accommodation, finding campus facilities, and receiving official announcements.
 
-CampusFlow is not simply a notice board or CRUD application. Its value comes from workflow orchestration: a request is submitted, validated, assigned, reviewed by an authorized person, acted upon, recorded and made visible to the appropriate participants. Every sensitive action should have clear ownership and an audit trail.
+JaypeeHood is not simply a notice board or CRUD application. Its value comes from workflow orchestration: a request is submitted, validated, assigned, reviewed by an authorized person, acted upon, recorded and made visible to the appropriate participants. Every sensitive action should have clear ownership and an audit trail.
 
 The initial implementation is intended for one university context, but the design should avoid hardcoding institution-specific policies. A future multi-institution version could support separate university tenants, configurable roles, departments, hostels, workflows, branding and policy settings. Multi-tenancy is a future architectural consideration, not a claim that the first release already supports multiple universities.
 
@@ -28,7 +28,7 @@ This creates potential problems:
 - Service teams may lack a consolidated view of pending work and recurring issues.
 - Official rules and answers may be difficult for students to find.
 
-These are problem hypotheses to validate through interviews and observation at the target institution. CampusFlow must not claim that a specific current university process is inefficient until it has been investigated.
+These are problem hypotheses to validate through interviews and observation at the target institution. JaypeeHood must not claim that a specific current university process is inefficient until it has been investigated.
 
 ## 3. Vision
 

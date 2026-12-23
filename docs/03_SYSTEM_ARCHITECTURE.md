@@ -94,7 +94,7 @@ A module should own its business rules and persistence boundaries. Avoid one gia
 ### Suggested package pattern
 
 ```text
-com.campusflow
+com.JaypeeHood
   identity/
     api/
     application/

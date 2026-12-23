@@ -49,7 +49,7 @@ For a single-institution pilot, some tenant columns may appear redundant. Keepin
 - `student_record`: institution-specific student reference and hostel association, if needed.
 - `staff_record`: staff identifier and department/operational assignment, if needed.
 
-Avoid copying a complete ERP record into CampusFlow. Store a stable external identifier and only the attributes necessary for authorized operations.
+Avoid copying a complete ERP record into JaypeeHood. Store a stable external identifier and only the attributes necessary for authorized operations.
 
 ### 3.3 Visitor management
 - `visitor_request`: student owner, visitor details, intended visit window, status and policy snapshot/reference.
@@ -211,7 +211,7 @@ Do not create indexes blindly. Every index adds write and storage cost.
 
 ```json
 {
-  "type": "https://campusflow.example/errors/validation",
+  "type": "https://JaypeeHood.example/errors/validation",
   "title": "Validation failed",
   "status": 400,
   "code": "VALIDATION_ERROR",

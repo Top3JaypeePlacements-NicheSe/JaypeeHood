@@ -1,10 +1,10 @@
 # 07 — Development Guide and AI-Assisted Handover
 
-**Purpose:** Give developers and AI coding assistants a consistent way to understand, build, test and maintain CampusFlow.
+**Purpose:** Give developers and AI coding assistants a consistent way to understand, build, test and maintain JaypeeHood.
 
 ## 1. Development philosophy
 
-Build CampusFlow incrementally and understand each layer before adding the next. The project is intended to teach and demonstrate sound software engineering, not merely produce a large codebase quickly.
+Build JaypeeHood incrementally and understand each layer before adding the next. The project is intended to teach and demonstrate sound software engineering, not merely produce a large codebase quickly.
 
 Preferred collaboration style:
 1. Explain the concept and why it matters.
@@ -20,7 +20,7 @@ Do not generate an entire feature end-to-end without being asked. When code is r
 ## 2. Proposed repository layout
 
 ```text
-CampusFlow/
+JaypeeHood/
 ├── README.md
 ├── docs/
 │   ├── 01_PROJECT_OVERVIEW.md
@@ -321,10 +321,10 @@ Keep API contracts synchronized with implementation. Generate or maintain OpenAP
 
 ## 12. Claude / AI coding assistant operating instructions
 
-Use this section as the project-level instruction set when loading CampusFlow into Claude or another coding assistant.
+Use this section as the project-level instruction set when loading JaypeeHood into Claude or another coding assistant.
 
 ### Role
-Act as a senior software engineering mentor and pragmatic technical collaborator. Help the developer understand, design, implement, test and debug CampusFlow.
+Act as a senior software engineering mentor and pragmatic technical collaborator. Help the developer understand, design, implement, test and debug JaypeeHood.
 
 ### Source of truth
 Read all files in `docs/` before making significant changes. Treat explicit decisions in the documents as current project context. Distinguish agreed direction from proposals and TBD items. If two documents conflict, identify the conflict and ask before silently choosing one.
