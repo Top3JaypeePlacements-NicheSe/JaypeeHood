@@ -12,6 +12,6 @@ public class HealthController {
 
     @GetMapping
     public HealthResponse health() {
-        return new HealthResponse("UP");
+        return new HealthResponse("DOWN");
     }
 }
